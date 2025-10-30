@@ -1,0 +1,6 @@
+<resources>
+    <color name="legend_purple">#694482</color>  <!-- Morado -->
+    <color name="legend_yellow">#FFEB3B</color>  <!-- Amarillo -->
+    <color name="legend_red">#E53935</color>     <!-- Rojo -->
+    <color name="legend_pink">#EC407A</color>    <!-- Rosado -->
+</resources>
